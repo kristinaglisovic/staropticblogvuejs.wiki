@@ -35,5 +35,5 @@ Based on this architectures, it contains 6 layers:**
 
 * This is crucial to prevent the system from "falling apart" or becoming obsolete and non-functional as technology advances (the system remains "locked" into outdated technologies).
 
-# Conclusion:
+# Conclusion
 **Organize the code in a way that the system minimally depends on things that are subject to change.**
