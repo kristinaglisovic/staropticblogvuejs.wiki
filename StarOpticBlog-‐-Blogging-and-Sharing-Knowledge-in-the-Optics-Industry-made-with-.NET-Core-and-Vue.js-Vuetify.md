@@ -21,4 +21,17 @@ Star Optic Blog App is a real-life use case project, thoughtfully designed with 
 * **Console Logging:** The project includes console logging for monitoring and debugging purposes.
 
 
+# Configurations:
+
+All necessary configurations for entities have been implemented.
+
+**Extension Methods:**
+
+Several extension methods have been created and utilized throughout the project.
+
+**Validations:**
+
+Each endpoint that modifies the system's state has been thoroughly validated with appropriate and meaningful error messages.
+
+
 
