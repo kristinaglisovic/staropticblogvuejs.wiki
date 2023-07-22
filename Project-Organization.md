@@ -24,6 +24,9 @@ Based on this architectures, it contains 6 layers:**
 5. **Domain:** The Domain is the most crucial layer where the fundamental concepts of the system are defined. It must not depend on other layers and should rely solely on the .NET Framework and classes defined internally.
 6. **Tests:** The purpose of the testing layer is to ensure the quality and correctness of a software application by confirming that it behaves as expected in various scenarios and use cases. It consists of a set of tests designed to verify that the software code produces the expected results. These tests are created to evaluate the application's functionalities and potential error scenarios.
 
+![image](https://github.com/kristinaglisovic/staropticblogvuejs/assets/58527805/a6b4e1d0-4866-4947-b8d4-7ddb73324d42)
+
+
 # Layer connectivity
 
 * The rule is that each layer can "see" any layer below it and vice versa, meaning it cannot see the layer above it.
@@ -31,3 +34,6 @@ Based on this architectures, it contains 6 layers:**
 * This implies that the most important layer should be the least dependent. In other words, all other layers can depend on it, while it should not depend on any other layer and should not be subject to changes due to changes in other layers.
 
 * This is crucial to prevent the system from "falling apart" or becoming obsolete and non-functional as technology advances (the system remains "locked" into outdated technologies).
+
+# Conclusion:
+**Organize the code in a way that the system minimally depends on things that are subject to change.**
