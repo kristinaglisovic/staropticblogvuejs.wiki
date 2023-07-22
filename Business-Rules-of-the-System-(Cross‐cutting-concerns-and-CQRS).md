@@ -1,15 +1,15 @@
 # Cross-cutting concerns
 In the project, the following Cross-cutting concerns have been implemented, which are common to all use cases:
 
-* Exception Handling: The application includes a mechanism to handle and manage errors or exceptions that may occur during its execution. Proper exception handling ensures that the system gracefully handles unexpected situations and maintains stability.
+* **Exception Handling:** The application includes a mechanism to handle and manage errors or exceptions that may occur during its execution. Proper exception handling ensures that the system gracefully handles unexpected situations and maintains stability.
 
-* Logging: The system logs relevant information, such as use case names, timestamps, user identities, success/failure statuses, and additional data, to record the application's behavior and activities. This logging capability aids in troubleshooting, auditing, and monitoring the application.
+* **Logging:** The system logs relevant information, such as use case names, timestamps, user identities, success/failure statuses, and additional data, to record the application's behavior and activities. This logging capability aids in troubleshooting, auditing, and monitoring the application.
 
-* Validation: The project implements data validation to ensure that input data and user actions comply with specific rules and constraints. Validating data helps maintain data integrity and prevents the system from processing invalid or malicious data.
+* **Validation:** The project implements data validation to ensure that input data and user actions comply with specific rules and constraints. Validating data helps maintain data integrity and prevents the system from processing invalid or malicious data.
 
-* Authorization: Ensures that users can only perform actions they are authorized to based on their privileges and roles.
+* **Authorization:** Ensures that users can only perform actions they are authorized to based on their privileges and roles.
 
-* Execution Duration Tracking: The project includes functionality to monitor and track the execution time of critical operations or use cases.
+* **Execution Duration Tracking:** The project includes functionality to monitor and track the execution time of critical operations or use cases.
 
 # CQRS (Command and Query Responsibility Segregation) usage in project
 
